@@ -1,6 +1,6 @@
 {
-  "run_id": "20261128T235836Z-1b45eab8",
-  "generated_at_utc": "2026-11-28T23:58:36.285859+00:00",
+  "run_id": "20261129T063736Z-8526a88b",
+  "generated_at_utc": "2026-11-29T06:37:36.232335+00:00",
   "run_type": "operational-latest",
   "project": "BTC-USD Signal",
   "model_version": "1.0",
@@ -11,8 +11,8 @@
     "coinbase_history_start": "2015-07-20",
     "warmup_end": "2016-02-03",
     "evaluation_start": "2016-02-04",
-    "evaluation_end": "2026-11-27",
-    "calendar_days": 3950
+    "evaluation_end": "2026-11-28",
+    "calendar_days": 3951
   },
   "rules": {
     "buy": [
@@ -32,23 +32,23 @@
   "metrics": {
     "strategy": {
       "total_return": 429.9912205262523,
-      "annualized_return": 0.751861897497315,
+      "annualized_return": 0.7516132486983294,
       "max_drawdown": -0.48310296740433956,
       "num_operations": 38,
       "win_rate": 0.5,
-      "sharpe_ratio": 1.4892941604234338
+      "sharpe_ratio": 1.4891045322730168
     },
     "buy_and_hold": {
-      "total_return": 153.27843501121163,
-      "annualized_return": 0.593168416723779,
+      "total_return": 151.87984226397586,
+      "annualized_return": 0.5916406445744422,
       "max_drawdown": -0.8380153496105092,
       "num_operations": 0,
       "win_rate": 0.0,
-      "sharpe_ratio": 1.0355138948101263
+      "sharpe_ratio": 1.034108361247285
     }
   },
   "provenance": {
-    "source_commit": "c12072c8145938539124bcfa8092569f4194a66a",
+    "source_commit": "64135ef260edeeb28d4806156265ac2395b27504",
     "python": "3.13.0",
     "dependencies": {
       "numpy": "2.4.6",
@@ -57,53 +57,53 @@
       "requests": "2.34.2"
     },
     "requirements_lock_sha256": "fab3e8cfa60b28ba3c8d3999d5a78c1077b20eb8b2066e74811d9b4ddd39073b",
-    "input_candles_sha256": "a75863608d40d992553c3e29f6b8dfe6d23f0b384ffef7b5fd4ea31b4079d4e0",
-    "input_observations": 4149,
+    "input_candles_sha256": "aa25f9abaa2bf229b734791fb4f0b1ead100a9910c39061f67d33a1f01dae840",
+    "input_observations": 4150,
     "input_first_candle": "2015-07-20",
-    "input_last_candle": "2026-11-27",
+    "input_last_candle": "2026-11-28",
     "historical_cache_allowed": true,
     "frozen_baseline_manifest": "runs/baseline-v1-2026-07-26/manifest.json"
   },
   "artifacts": {
     "raw_candles.csv": {
       "path": "raw_candles.csv",
-      "sha256": "a75863608d40d992553c3e29f6b8dfe6d23f0b384ffef7b5fd4ea31b4079d4e0",
-      "bytes": 242505
+      "sha256": "aa25f9abaa2bf229b734791fb4f0b1ead100a9910c39061f67d33a1f01dae840",
+      "bytes": 242565
     },
     "status.json": {
       "path": "status.json",
-      "sha256": "2e1ad5cb59bf1dafcafb8bc8d847e51bdc76a7edbb519b52c545d4ab3d6779ed",
-      "bytes": 1226
+      "sha256": "d59805769a3885d1b9bc058eef392462a27d65253567a999ccdd559c1b3b6d7c",
+      "bytes": 1236
     },
     "live-status.json": {
       "path": "live-status.json",
-      "sha256": "67162f75dbba19bda2a1808cc91a12796c0d0da8d77c0212a9d9256c682dbbe8",
-      "bytes": 1134
+      "sha256": "79cc845025f1ddeb2d2e8c38b6eebe62f1321d6f15b1c4973e05c71482befaf1",
+      "bytes": 1129
     },
     "chart-data.json": {
       "path": "chart-data.json",
-      "sha256": "2825fd6181c8ff211f6ea88be8f92f6d7a0582c22f70115baf5cd2ded6182a75",
-      "bytes": 914225
+      "sha256": "c58bef79d88ec172bb4178236a2f27005c38ef64775796a7f647f2c078b43c35",
+      "bytes": 914454
     },
     "historical_signals.csv": {
       "path": "historical_signals.csv",
-      "sha256": "dcdd1d9cf0e603d96cacb9bf1f5642552a0d838edae40668dfb4c1fb9905ebc0",
-      "bytes": 658091
+      "sha256": "35b837ee5984a0c6cbb627e7cce19c8783330e25a2cc54dfd6168a7ee869b90b",
+      "bytes": 658256
     },
     "equity_timeseries.csv": {
       "path": "equity_timeseries.csv",
-      "sha256": "a8d81fd9c3bf0fff51ca57ea11af49a07f675adf93e2e12df9d43d59eeb0c9ae",
-      "bytes": 338269
+      "sha256": "4a8bfe9c671cd7eb142ee9def6beb2827e3f4277de89f7d7d829481a22d67a6a",
+      "bytes": 338348
     },
     "report.txt": {
       "path": "report.txt",
-      "sha256": "bb4c12da88261145529279b4c78d6a473515d6a6c4f4b26a407008da56cf9a7b",
+      "sha256": "6b50a95bd2401cdae1f719f0173fbc2786182c6de5de54388928f08ca7471a20",
       "bytes": 966
     },
     "price_sma_signals.png": {
       "path": "price_sma_signals.png",
-      "sha256": "ab2da42f17c18da1ca331c434c9c885da84b0068f63bd79d053557d8e79c23ce",
-      "bytes": 225690
+      "sha256": "ff7a6d7f253196a8e9ab9cc4acb7dbf22314e55998a920b9cadb07889bed96ee",
+      "bytes": 226458
     }
   }
 }
