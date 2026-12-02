@@ -1,16 +1,16 @@
 BTC-USD SIGNAL
-Candela DAILY: 2026-11-30 UTC
+Candela DAILY: 2026-12-01 UTC
 Fonte: Coinbase Advanced Trade - BTC-USD
 
 Azione: VENDI
 Rischio informativo: ALTO
-Close BTC-USD: 59539.50 USD
-Spot BTC-USD: 59562.02 USD
-Spot BTC-EUR: 54851.82 EUR
-SMA50: 72835.86
-SMA200: 71498.54
-RSI14: 28.15
-ATR14: 2871.61
+Close BTC-USD: 59626.54 USD
+Spot BTC-USD: 59525.03 USD
+Spot BTC-EUR: 54932.47 EUR
+SMA50: 72393.54
+SMA200: 71401.38
+RSI14: 28.62
+ATR14: 2826.94
 
 BTC-USD Signal
 
@@ -18,8 +18,8 @@ Azione: VENDI
 Rischio: ALTO
 
 Prezzo:
-59.562 USD
-54.851 EUR
+59.525 USD
+54.932 EUR
 
 Sintesi:
 Trend lungo periodo negativo.
@@ -29,20 +29,20 @@ Debolezza tecnica o uscita protettiva confermata.
 Indicazione:
 Valutare la riduzione del rischio o vendita.
 
-BACKTEST 2016-02-04 - 2026-11-30
+BACKTEST 2016-02-04 - 2026-12-01
 Esecuzione: azione a chiusura t applicata al rendimento t+1
 Costi e slippage: non inclusi
 
 BTC-USD Signal
 - Rendimento totale: 42999.12%
-- Rendimento annualizzato: 75.11%
+- Rendimento annualizzato: 75.09%
 - Drawdown massimo: -48.31%
 - Operazioni completate: 38
 - Operazioni vincenti: 50.0%
 - Sharpe Ratio: 1.489
 
 Buy & Hold BTC-USD
-- Rendimento totale: 15245.63%
+- Rendimento totale: 15268.06%
 - Rendimento annualizzato: 59.18%
 - Drawdown massimo: -83.80%
 - Sharpe Ratio: 1.034
