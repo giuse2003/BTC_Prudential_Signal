@@ -1,6 +1,6 @@
 {
-  "run_id": "20261206T165305Z-8436f46c",
-  "generated_at_utc": "2026-12-06T16:53:05.197451+00:00",
+  "run_id": "20261206T230340Z-796dad90",
+  "generated_at_utc": "2026-12-06T23:03:40.632001+00:00",
   "run_type": "operational-latest",
   "project": "BTC-USD Signal",
   "model_version": "1.0",
@@ -48,7 +48,7 @@
     }
   },
   "provenance": {
-    "source_commit": "dcb1aa464b04c8d8b46d531b5705b8a8275bbe79",
+    "source_commit": "0aad12754bdfe0f7c7c71f6101bdee0272de2e1d",
     "python": "3.13.0",
     "dependencies": {
       "numpy": "2.4.6",
@@ -72,17 +72,17 @@
     },
     "status.json": {
       "path": "status.json",
-      "sha256": "89f402ceed49c991222c1ad5468b4ecf4fb1bee7287f77668338727651dd22e6",
+      "sha256": "4298e2cba5cc05b2c57b34c180b22a505e9c1fd45054f15ad1f2cd1051dd7a2e",
       "bytes": 1229
     },
     "live-status.json": {
       "path": "live-status.json",
-      "sha256": "473c900b5e6687376fee7ed3af21e2c88b0ab15f5bd65fc9d48166a942c6c623",
-      "bytes": 1135
+      "sha256": "f16360d3c63548ec1c1415e650ae641758183c04c8ec886df2993a0381b92d1a",
+      "bytes": 1126
     },
     "chart-data.json": {
       "path": "chart-data.json",
-      "sha256": "3d0f6ccbd5db035b0f1ce880580bf71143eb2254e77deae6d4a6e03bf9bd9cda",
+      "sha256": "2e0f5d20f770e3be2f1e6c3ed5bf050e8981d59f501679a558f737e79b8c2aca",
       "bytes": 916022
     },
     "historical_signals.csv": {
@@ -97,7 +97,7 @@
     },
     "report.txt": {
       "path": "report.txt",
-      "sha256": "6c7ad7e10dc374a208a058440a8a5d82778f3dc85fd89505d4f5761443a55553",
+      "sha256": "3e1cd33aa5ed622c3bf9e4170dfc84f5f54618ecdc3937dc8795f174f818a425",
       "bytes": 966
     },
     "price_sma_signals.png": {
