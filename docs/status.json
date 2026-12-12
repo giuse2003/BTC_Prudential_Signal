@@ -1,6 +1,6 @@
 {
-  "run_id": "20261211T101018Z-8a95ec2e",
-  "generated_at_utc": "2026-12-11T10:10:18.953417+00:00",
+  "run_id": "20261212T032056Z-9f0bb4ad",
+  "generated_at_utc": "2026-12-12T03:20:56.957442+00:00",
   "run_type": "operational-latest",
   "project": "BTC-USD Signal",
   "model_version": "1.0",
@@ -8,20 +8,20 @@
   "market": "BTC-USD",
   "timezone": "UTC",
   "mode": "DAILY",
-  "candle_date": "2026-12-10",
+  "candle_date": "2026-12-11",
   "action": "VENDI",
-  "price_usd": 46884.03,
+  "price_usd": 46934.52,
   "price_eur": null,
   "status": "Attivo",
   "risk_level": "ALTO",
-  "rsi": 30.188166931058888,
-  "sma50": 66353.2652,
-  "sma200": 70127.1469,
-  "atr": 3772.0902890934303,
-  "volume_btc": 17070.05318831,
-  "volume_avg20_btc": 23499.254989857,
-  "previous_close": 50438.99,
-  "previous_sma50": 67096.078,
+  "rsi": 30.327104781596432,
+  "sma50": 65665.8124,
+  "sma200": 69975.57415,
+  "atr": 3635.684156927865,
+  "volume_btc": 13117.49982067,
+  "volume_avg20_btc": 23291.4357799245,
+  "previous_close": 46884.03,
+  "previous_sma50": 66353.2652,
   "condition_groups": {
     "buy": [
       {
@@ -34,7 +34,7 @@
       },
       {
         "label": "prezzo sopra quello di 7 giorni prima",
-        "passed": false
+        "passed": true
       },
       {
         "label": "volume BTC-USD sopra media 20 giorni",
