@@ -1,6 +1,6 @@
 {
-  "run_id": "20261221T234748Z-25e219d8",
-  "generated_at_utc": "2026-12-21T23:47:48.201519+00:00",
+  "run_id": "20261222T042252Z-ef45d3b9",
+  "generated_at_utc": "2026-12-22T04:22:52.403681+00:00",
   "run_type": "operational-latest",
   "project": "BTC-USD Signal",
   "model_version": "1.0",
@@ -9,14 +9,14 @@
   "timezone": "UTC",
   "mode": "LIVE PREVIEW",
   "action": "VENDI",
-  "price_usd": 44941.95,
-  "price_eur": 42035.0,
-  "volume_24h_btc": 11658.41382893,
+  "price_usd": 45764.6,
+  "price_eur": 42829.81,
+  "volume_24h_btc": 11436.97471839,
   "status": "Attivo",
-  "rsi": 33.81086183563583,
-  "sma50": 58933.440599999994,
-  "sma200": 68714.4197,
-  "atr": 2819.2354291181437,
+  "rsi": 36.64091969043172,
+  "sma50": 58316.3308,
+  "sma200": 68638.3529,
+  "atr": 2709.270959691338,
   "risk_level": "ALTO",
   "condition_groups": {
     "buy": [
@@ -30,7 +30,7 @@
       },
       {
         "label": "prezzo live sopra quello di 7 giorni prima",
-        "passed": false
+        "passed": true
       },
       {
         "label": "volume BTC-USD live sopra media 20 giorni",
