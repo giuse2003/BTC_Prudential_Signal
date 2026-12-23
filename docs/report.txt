@@ -5,8 +5,8 @@ Fonte: Coinbase Advanced Trade - BTC-USD
 Azione: VENDI
 Rischio informativo: ALTO
 Close BTC-USD: 47976.41 USD
-Spot BTC-USD: 47021.54 USD
-Spot BTC-EUR: 44020.28 EUR
+Spot BTC-USD: 47207.15 USD
+Spot BTC-EUR: 44200.69 EUR
 SMA50: 58360.57
 SMA200: 68649.41
 RSI14: 43.38
@@ -18,8 +18,8 @@ Azione: VENDI
 Rischio: ALTO
 
 Prezzo:
-47.021 USD
-44.020 EUR
+47.207 USD
+44.200 EUR
 
 Sintesi:
 Trend lungo periodo negativo.
